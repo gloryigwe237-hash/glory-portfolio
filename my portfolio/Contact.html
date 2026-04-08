@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="contact-page">
+    <main class="contact-shell">
+      <a class="contact-back" href="index.html">Back to home</a>
+
+      <section class="contact-card">
+        <div class="contact-copy">
+          <p class="contact-eyebrow">Get in touch</p>
+          <h1>Let's build something clean, bold, and memorable.</h1>
+          <p class="contact-intro">
+            I design responsive frontend experiences and I am always open to new
+            projects, collaborations, and creative ideas.
+          </p>
+
+          <div class="contact-highlights">
+            <div>
+              <span>Fast response</span>
+              <p>I usually reply to new messages as soon as I can.</p>
+            </div>
+            <div>
+              <span>Project-ready</span>
+              <p>Landing pages, portfolio sites, and modern web interfaces.</p>
+            </div>
+          </div>
+        </div>
+
+        <form
+          class="contact-form-panel"
+          id="contactForm"
+          action="https://formsubmit.co/gloryigwe237@gmail.com"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="New portfolio message" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+
+          <label for="contactname">Your name</label>
+          <input
+            type="text"
+            id="contactname"
+            name="name"
+            placeholder="joe jane"
+            required
+          />
+
+          <label for="contactemail">Your email</label>
+          <input
+            type="email"
+            id="contactemail"
+            name="email"
+            placeholder="janejoe@email.com"
+            required
+          />
+
+          <label for="message">Your message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Send in your message here..."
+            required
+          ></textarea>
+
+          <button type="submit" id="submit">Send message</button>
+          <p class="contact-form-note">
+            Messages sent here will be delivered to
+            <strong>gloryigwe237@gmail.com</strong>.
+          </p>
+        </form>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
